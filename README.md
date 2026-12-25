@@ -4,4 +4,4 @@
 Сборка .exe из .py:
 pip install -r requirements.txt pyinstaller; pyinstaller --onefile kpd_render.py
 
-ЛУЧШИЕ СКРИПТЫ/МОДЫ ДЛЯ САМПА - https://discord.gg/wr4pYsKpk
+ЛУЧШИЕ СКРИПТЫ/МОДЫ ДЛЯ САМПА - https://discord.gg/pewT5hnXnD
